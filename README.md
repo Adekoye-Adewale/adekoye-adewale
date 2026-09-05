@@ -41,7 +41,7 @@ Currently working at **Majeurs Holdings**, where I contribute to building and ma
 
 * **Portfolio:** [akanda.dev](https://akanda.dev/)
 * **LinkedIn:** [linkedin.com/in/adekoye-adewale](https://linkedin.com/in/adekoye-adewale)
-* **X:** [@**akanda**](https://x.com/adekoye_adewale)
+* **X:** [@**adekoye_adewale**](https://x.com/adekoye_adewale)
 * **Instagram:** [@**akanda**](https://instagram.com/__akanda__)
 * **Medium:** [@**akanda**](https://medium.com/@__akanda__)
 
